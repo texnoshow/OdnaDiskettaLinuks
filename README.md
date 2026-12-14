@@ -1,0 +1,2 @@
+# OdnaDiskettaLinuks
+hi
